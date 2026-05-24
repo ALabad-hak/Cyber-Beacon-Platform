@@ -1,0 +1,438 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+   font-family: "Tajawal", sans-serif;
+   overflow-x: hidden; 
+}
+
+header{
+    padding: 0 5px;
+    box-sizing: border-box;
+    display: flex;
+    width: 100%;
+    height: 70px;
+    background-color: gray;
+    box-shadow: 0px 0px 12px black;
+    position: fixed;
+    z-index: 1;/* لتثبيت الهيدر العلوي */
+}
+
+nav{
+    width: 85%;
+    margin-top: 8px;
+    padding: 35px 0;
+    display: flex;
+    font-size: 22px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 20px; 
+    position: relative;
+}
+
+nav ul li a{
+    text-decoration: none;/* لازالة الخطوط من الروابط */
+    color: #fff;
+    transition: color 0.3s;
+}
+
+nav ul li::after{
+    content: '';
+    height: 3px;
+    width: 0;
+    background: #61f7ff;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+
+nav ul li:hover::after{
+    width: 100%;
+}
+
+.custom-button {
+    background-color: rgb(20, 27, 83);  
+    color: white;             
+    padding: 12px 40px;         
+    border: none;              
+    border-radius: 15px;       
+    font-size: 18px;           
+    font-weight: 500;         
+    cursor: pointer;           
+    transition: background 0.3s ease; 
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    min-width: 200px;         
+}
+
+.custom-button:hover {
+    background-color: #c38ae4; 
+}
+
+.custom-button:active {
+    transform: scale(0.98);   
+}
+
+#photo img{
+    width: 120px;
+    height: 1;
+    margin-top: 4px;
+}
+
+#images-main{
+    width: 100%;
+    height: 650px;
+    margin-top: 72px;
+}
+
+marquee{
+    position: absolute;
+    top: 250px;
+    right: 400px;
+    color: #fff;
+    text-align: center;
+    font-size: 3vw;
+    width: 400px;
+    height: 200px;
+}
+
+#header-siction {
+    width: 100%;
+    min-height: 400px; 
+    background: #fff;
+    display: flex;       
+    align-items: center;
+    justify-content: center;
+}
+
+.head-sub {
+    text-align: center;
+    width: 100%;
+    max-width: 800px;     
+    margin: 0 auto;       
+}
+
+.head-sub > h3 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 0;      
+}
+
+.head-sub img {
+    width: 190px;
+    margin-top: 20px;
+    margin-left: 0;       
+    display: inline-block; 
+}
+
+.head-sub > p {
+    font-size: 27px;
+    font-weight: bold;
+    color: rgb(121, 112, 94);
+    margin-top: 30px;
+    margin-left: 0;       
+}
+
+.languages-section {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 40px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 30px;
+    width: 260px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background-color: #ce89f6;
+}
+
+.container .card-link{
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.icon-wrapper {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+.card a{
+    text-decoration: none;
+}
+
+.card p {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.coureses-section{
+    padding: 15px 0px;
+    width: 100%;
+    text-align: right;
+    margin-top: 60px;
+    box-sizing: border-box;
+}
+    
+.coureses-section h1{
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.platform div{
+    width: 274px;
+    min-height: 420px;
+    padding: 10px;
+    border: 2px solid white;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 1px 1px 12px gray;
+    background-color: #fff;
+    border-radius: 8px;
+    text-align: center;
+} 
+
+.platform{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.platform a{
+    text-decoration: none;
+    color: black;
+}
+
+.platform a button{
+    border-radius: 4px;
+    width: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    background: none;
+    border: 1px solid #575738;
+    outline: none;
+}
+
+.platform button:hover{
+    color: #fff;
+    background-color: #10e4ef;
+    transition: 0.5s;
+}
+
+#mun{
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.foo-main{
+    width: 100%;
+    min-height: 280px;
+    background-color: rgb(20, 27, 83);
+    margin-top: 150px;
+    clear: both;
+    direction: ltr;
+    display: flex;
+    justify-content: center; 
+    gap: 280px;              /* لعمل مسافة بين القوائم */
+    padding: 40px 20px;     /* إعطاء مساحة داخلية علوية وسفلية */
+    box-sizing: border-box;
+}
+
+#foot-sub{
+    font-size: 22px;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: left;
+    color: red;
+}
+
+.foo-main a{
+    text-decoration: none;
+    color: #fff;
+    transition: 0.5s;
+}
+
+.foo-main a:hover{
+    color: red;
+}
+
+#foot-area{
+    background-color: rgb(20, 27, 83);
+    width: 100%;
+    height: 50px;
+    display: flex; /* لتحويل العنصر من inline to bolck */
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    direction: ltr;
+}
+
+#foot-area h5{
+    font-weight: 400;
+    font-size: 18px;
+}
+
+footer #main{
+    text-decoration: underline;
+}
+
+/* --- تعديلات الشاشات المتوسطة والجوال --- */
+@media (max-width: 992px) {
+    header {
+        height: auto;
+        flex-direction: column;
+        padding: 15px 0;
+        position: relative; /* فك التثبيت في الجوال لتسهيل التصفح */
+        align-items: center;
+    }
+
+    nav {
+        width: 100%;
+        padding: 10px 0;
+        font-size: 18px;
+    }
+
+    nav ul li {
+        display: block; /* روابط القائمة فوق بعضها */
+        margin: 10px 0;
+    }
+
+    /* حذف الماركي في الجوال والتابلت لجمالية التصميم */
+    marquee {
+        display: none;
+    }
+
+    #images-main {
+        height: 350px;
+        margin-top: 0; /* لأن الهيدر لم يعد ثابتاً */
+    }
+
+    /* تنسيق قسم التعريف */
+    .head-sub > h3 {
+        font-size: 28px;
+    }
+
+    .head-sub > p {
+        font-size: 18px;
+        padding: 0 20px;
+        line-height: 1.6;
+    }
+
+    /* تنسيق البطاقات (أقسام المجالات) */
+    .container {
+        gap: 15px;
+    }
+
+    .card {
+        width: 40%; /* بطاقتان بجانب بعضهما في التابلت */
+        min-width: 250px;
+    }
+
+    /* تنسيق الفوتر (Footer) ليكون مرناً */
+    .foo-main {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 0;
+    }
+
+    #foot-sub {
+        margin-left: 0; /* حذف الإزاحة الكبيرة */
+        float: none;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    #foot-sub ul li {
+        list-style: none;
+        margin-bottom: 8px;
+    }
+}
+
+/* --- تعديلات الجوال الصغير جداً (أقل من 600px) --- */
+@media (max-width: 600px) {
+    #images-main {
+        height: 250px;
+    }
+
+    .section-title, .coureses-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .card {
+        width: 90%; /* بطاقة واحدة في كل سطر */
+    }
+
+    .platform {
+        gap: 30px;
+    }
+
+    .platform div {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .platform img {
+        width: 100% !important; /* تجعل الصور تتناسب مع عرض البطاقة */
+        height: auto !important;
+    }
+}
+
+@media (max-width: 992px) {
+    #foot-sub ul {
+        padding: 0;
+    }
+}

@@ -1,0 +1,188 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    line-height: 1.6;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65 )),
+    url(images-of-project/sss.webp);
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+}
+
+.container {
+    max-width: 900px;
+    width: 95%;
+    margin-top: 60px;
+    text-align: center;
+    color: #fff;
+    background: #3f7495;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.section {
+    background: #fdfdfd;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-right: 5px solid #95c6e7;
+    border-radius: 10px;
+    transition: 0.3s;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.section:hover {
+    background: #eef7ff; 
+    border-right: 5px solid #3498db;
+}
+
+.section h2 {
+    color: #3f7495;
+    margin-top: 0;
+}
+
+.section p {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.section img{
+    display: block;
+    justify-content: center;
+}  
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #8ac3f9;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(46, 251, 241, 0.5);
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content a {
+  color: rgb(2, 44, 103);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  color: black;
+  position: relative;
+}
+
+/* 1. إخفاء الصورة افتراضياً وتحديد موضعها وحجمها */
+.dropdown-content a .img-disply {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 100%; 
+  margin-right: 10px; 
+  width: 120px; 
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  z-index: 2;
+}
+
+/* 2. إظهار الصورة فوراً عند تمرير الماوس فوق الرابط المحدد */
+.dropdown-content a:hover .img-disply {
+  display: block;
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background: #3498db;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #45f4f4;
+    transform: scale(1.05);
+} 
+
+footer #foot{
+    display:block; 
+    margin-top:20px; 
+    color: #fff;
+    font-weight: bold;
+    font-size: 22px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-block;
+    padding: 10px 30px;
+    border: 2px solid transparent;
+}
+
+#foot:hover {
+    color: #1f3862;
+    border-bottom: 2px solid #1f3862;
+    transform: scale(1.1);
+}
+
+/* --- تعديلات الجوال (Media Query) --- */
+@media (max-width: 768px) {
+    .container {
+        width: 92%;
+        padding: 20px 10px; /* تقليل الحشو لزيادة المساحة المتاحة للنص */
+        margin-top: 30px;
+    }
+
+    .container h1 {
+        font-size: 24px; /* تصغير العنوان ليناسب شاشة الجوال */
+    }
+
+    .section {
+        flex-direction: column; /* ترتيب العناصر (Logo، نص، أزرار) عمودياً */
+        text-align: center;
+        padding: 20px 15px;
+        gap: 10px;
+    }
+
+    .section p {
+        font-size: 1rem;
+        margin-bottom: 15px;
+    }
+
+    .dropdown {
+        width: 100%; /* تمديد الأزرار لتأخذ عرض الحاوية */
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center; /* توسيط محتوى الزر */
+    }
+
+    /* تحسين القوائم المنسدلة في وضع اللمس */
+    .dropdown-content {
+        position: static; /* جعل القائمة تفتح وتدفع المحتوى للأسفل بدلاً من التغطية عليه */
+        width: 100%;
+        box-shadow: none;
+        background-color: #f1f1f1;
+        border-radius: 8px;
+    }
+}

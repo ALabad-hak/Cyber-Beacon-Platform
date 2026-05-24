@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Tajawal", sans-serif;
+}
+
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.60), rgba(0, 0, 0, 0.60)),
+    url(images-of-project/image4.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #fff;
+}
+.content h1{
+    font-size: 70px;
+    margin-top: 80px;
+}
+
+.content p{
+    margin: 20px auto;
+    font-weight: 100px;
+    line-height: 25px;
+    font-size: 17px;
+    min-height: 50px;
+    direction: ltr;
+} 
+
+button{
+    width: 200px;
+    padding: 15px 0;
+    text-align: center;
+    margin: 20px 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid #009688;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+span{
+    background: #008796;
+    height: 100%;
+    width: 0;
+    border-radius: 25px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+    transition: 0.5s;
+}
+
+button:hover span{
+    width: 100%;
+}
+
+button:hover{
+    border: none;
+}
+
+/* --- تعديلات الشاشات الصغيرة (الجوال) --- */
+@media (max-width: 768px) {
+    .content h1 {
+        font-size: 35px; /* تصغير العنوان ليتناسب مع عرض الجوال */
+        margin-top: 40px;
+        padding: 0 10px;
+    }
+
+    .content p {
+        font-size: 15px;
+        padding: 0 20px; /* إضافة مسافة جانبية للنص */
+        line-height: 22px;
+    }
+
+    #main {
+        display: flex;
+        flex-direction: column; /* ترتيب الأزرار تحت بعضها بدلاً من بجانب بعض */
+        align-items: center;
+    }
+
+    button {
+        width: 80%; /* جعل الزر يأخذ مساحة أكبر من عرض الشاشة لسهولة الضغط */
+        margin: 10px 0;
+        max-width: 300px;
+    }
+}
+
+/* --- تعديلات إضافية للشاشات الصغيرة جداً (أقل من 480px) --- */
+@media (max-width: 480px) {
+    .content h1 {
+        font-size: 28px;
+    }
+    
+    .content p {
+        font-size: 14px;
+    }
+}

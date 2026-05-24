@@ -1,0 +1,131 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    font-family: "Tajawal", sans-serif;
+}
+
+.video-background {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -2;
+}
+
+.video-background video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.0);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(12, 25, 45, 0.4);
+  backdrop-filter: blur(2px);
+  z-index: -1;
+}
+
+.header-mun{
+    position: relative;
+    z-index: 1;
+    height: 65%;
+    width: 50%;
+    background:rgba(121, 218, 238, 0.2);
+    border-radius: 30px;
+    overflow:hidden;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(33, 33, 33, 0.37);
+}
+
+.header-mun #sub{
+    text-align: center;
+    font-weight: bold;
+    font-size: 36px;
+    margin-top: 22px;
+    color: rgb(32, 21, 109);
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    direction: ltr;
+    justify-content: center;
+}
+
+#image{
+    width: 140px;
+    height: 90px;
+    object-fit: contain;
+
+}
+
+.contien{
+    display: flex;
+    color: #fff;
+    font-size:30px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: 15px auto;
+}
+.contien p{
+   margin-top: 8px;
+}
+
+/* --- تعديلات الجوال لشاشة نبذة عن المنصة --- */
+@media (max-width: 768px) {
+    body {
+        /* السماح بالتمرير الطولي إذا كان النص طويلاً */
+        height: auto; 
+        min-height: 100vh;
+        padding: 20px 0;
+    }
+
+    .header-mun {
+        width: 90%; /* جعل الصندوق يأخذ مساحة أكبر من عرض الجوال */
+        height: auto; /* ترك الارتفاع يتحدد حسب كمية النص */
+        padding-bottom: 30px; /* مسافة جمالية في الأسفل */
+        border-radius: 20px;
+    }
+
+    .header-mun #sub {
+        font-size: 26px; /* تصغير حجم العنوان */
+        margin-top: 25px;
+        padding: 0 10px;
+    }
+
+    .contien {
+        width: 90%; /* إعطاء مساحة أكبر للنص */
+        font-size: 18px; /* تصغير الخط ليكون مريحاً للعين */
+        line-height: 1.6; /* تحسين المسافات بين الأسطر */
+    }
+}
+
+/* للشاشات الصغيرة جداً (مثل آيفون SE) */
+@media (max-width: 480px) {
+    .header-mun #sub {
+        font-size: 22px;
+    }
+    .contien {
+        font-size: 16px;
+    }
+}
+        
